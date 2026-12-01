@@ -59,8 +59,8 @@ export default function Home() {
   return (
     <main className="page">
       <header className="header">
-        <h1 className="title">Conversational Agent That Covers Loreal RFPs</h1>
-        <p className="description">
+        <h1 className="title">L'Oréal - Claire</h1>
+        <p className="description">Your RFP knowledge source
            </p>
       </header>
 
