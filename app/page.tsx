@@ -61,9 +61,7 @@ export default function Home() {
       <header className="header">
         <h1 className="title">Conversational Agent That Covers Loreal RFPs</h1>
         <p className="description">
-          Your ElevenLabs Conversational AI agent, brought to life with a Runway
-          avatar. The agent handles the conversation — Runway renders the face.
-        </p>
+           </p>
       </header>
 
       <button className="start-button" onClick={startCall} disabled={isCreating}>
