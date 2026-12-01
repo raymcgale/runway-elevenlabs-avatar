@@ -59,7 +59,7 @@ export default function Home() {
   return (
     <main className="page">
       <header className="header">
-        <h1 className="title">CLAIRE: ElevenLabs + Runway Avatar</h1>
+        <h1 className="title">Conversational Agent That Covers Loreal RFPs</h1>
         <p className="description">
           Your ElevenLabs Conversational AI agent, brought to life with a Runway
           avatar. The agent handles the conversation — Runway renders the face.
